@@ -1,16 +1,11 @@
-# Привет, я **Егор** 👋
+# zeotq
+### Also known as specapa, Egor Kudriavtsev
 
-Я разработчик с опытом работы в **C, C++, Python, JavaScript, TypeScript** и использую современные фреймворки **FastAPI** и **Next.js** для создания мощных backend и frontend решений. Я активно использую **Docker**, **GitHub**, и **CI/CD** для организации эффективной разработки и деплоя.
-
-Мой основной интерес лежит в области разработки, а также в интеграции **AI** и **ML**. В свободное время занимаюсь **3D моделированием**, **созданием видео** и **написанием музыки**.
-
-📚 В процессе освоения: **PyTorch**, **React**, **TensorFlow** и другие современные технологии.
-
-Связаться со мной:
+## Contact me :
 - Telegram: [@specapa](https://t.me/specapa)
 - Email: specapa@yandex.com
 
-## Технологии
+## Технологии | Technologies
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,fastapi,nextjs,docker,linux,cmake,git,github,vscode,sqlite,mongodb,redis,tailwind,postman,bash,sql" />
 </p>
