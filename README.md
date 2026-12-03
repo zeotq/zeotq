@@ -1,133 +1,57 @@
-# zeotq
-### Also known as specapa, Egor Kudriavtsev
-
-## Contact me :
-- Telegram: [@specapa](https://t.me/specapa)
-- Email: specapa@yandex.com
-
-## Технологии | Technologies
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,fastapi,nextjs,docker,linux,cmake,git,github,vscode,sqlite,mongodb,redis,tailwind,postman,bash,sql" />
-</p>
-<details>
-<summary>
-<h3>Подробно</h3>
-</summary>
-  
----
-
-<details>
-<summary>Языки программирования <p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts" height="30" /></summary>
-
-| Технология | Где использовал |
-|------------|-----------------|
-| <img src="https://skillicons.dev/icons?i=c" height="30" /> C | Системное программирование, написание собственной библиотеки структур данных |
-| <img src="https://skillicons.dev/icons?i=cpp" height="30" /> C++ | Расширение C-проектов, низкоуровневые алгоритмы |
-| <img src="https://skillicons.dev/icons?i=python" height="30" /> Python | Backend (FastAPI), Telegram-боты, автоматизация, WebSocket-сервисы |
-| <img src="https://skillicons.dev/icons?i=js" height="30" /> JavaScript | UI-скрипты, базовая интерактивность |
-| <img src="https://skillicons.dev/icons?i=ts" height="30" /> TypeScript | Frontend на Next.js, типизированный API-клиент |
-| <img src="https://skillicons.dev/icons?i=bash" height="30" /> Bash | Автоматизация в Unix-среде, Dev-скрипты |
-| <img src="https://skillicons.dev/icons?i=sql" height="30" /> SQL | Работа с SQLite и ORM, написание запросов |
-
-</details>
+<div align="center">
+  <h1>Егор Кудрявцев</h1>
+  <p><strong>Fullstack Software Engineer · Backend &amp; Infrastructure</strong></p>
+  <p>
+    <a href="https://t.me/specapa">Telegram (@specapa)</a> ·
+    <a href="mailto:specapa@gmail.com">specapa@gmail.com</a> ·
+    <a href="mailto:specapa@yandex.ru">specapa@yandex.ru</a>
+  </p>
+</div>
 
 ---
 
-<details>
-<summary>Фреймворки и библиотеки <p align="center"><img src="https://skillicons.dev/icons?i=fastapi,nextjs" height="30" /></summary>
+### Фокус и коммерция
 
-| Технология | Где использовал |
-|------------|-----------------|
-| <img src="https://skillicons.dev/icons?i=fastapi" height="30" /> FastAPI | Основной backend: API, WebSocket, авторизация, AI-интеграция |
-| <img src="https://skillicons.dev/icons?i=nextjs" height="30" /> Next.js | SSR/SPA frontend, OAuth2 авторизация, UI с TailwindCSS |
+Разрабатываю **Fullstack-решения под ключ** — от архитектуры, бэкенда и интерфейса до настройки серверов и дальнейшей поддержки. Основной вектор развития сейчас — **Go** (бэкенд-сервисы и системная разработка).
 
-</details>
+* **Разработка под ключ:** полный цикл — проектирование, веб-интерфейсы, бэкенд, деплой и сопровождение.
+* **Инфраструктура:** развертывание и настройка VPS и выделенных серверов с нуля (Linux, сети, безопасность).
+* **Комплаенс РФ:** технический аудит и приведение сайтов в соответствие с требованиями законодательства (включая 152-ФЗ).
 
----
-
-<details>
-<summary>Инфраструктура и DevOps<p align="center"><img src="https://skillicons.dev/icons?i=docker,linux" height="30" /></summary>
-
-| Технология | Где использовал |
-|------------|-----------------|
-| <img src="https://skillicons.dev/icons?i=docker" height="30" /> Docker | Контейнеризация backend и frontend, сборка с FastAPI + Next.js |
-| <img src="https://skillicons.dev/icons?i=linux" height="30" /> Unix/WSL | Основная среда разработки: сборка, деплой, shell-скрипты |
-| <img src="https://skillicons.dev/icons?i=cmake" height="30" /> CMake | Сборка C/C++ проектов, SHARED библиотеки |
-| 🛠️ Makefile | Автоматизация сборки C-проектов |
-| <img src="https://skillicons.dev/icons?i=git" height="30" /> Git | Версионирование, веточная стратегия с GitHub |
-| <img src="https://skillicons.dev/icons?i=github" height="30" /> GitHub | Репозитории, Issues, GitHub Actions |
-| <img src="https://skillicons.dev/icons?i=vscode" height="30" /> VS Code | Основной редактор: Devcontainers, плагины, терминал |
-
-</details>
+> Портфолио и коммерческие кейсы скоро появятся на сайте компании — он сейчас в разработке.
 
 ---
 
-<details>
-<summary>Базы данных<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,redis,sqlite" height="30" /></summary>
+### Стек
 
-| Технология | Где использовал |
-|------------|-----------------|
-| <img src="https://skillicons.dev/icons?i=mongodb" height="30" /> MongoDB | Использовалась в Telegram-боте и прототипах |
-| <img src="https://skillicons.dev/icons?i=redis" height="30" /> Redis | Кеширование в AI-сервисе |
-| <img src="https://skillicons.dev/icons?i=sqlite" height="30" /> SQLite | Тестовые проекты, оффлайн-хранение |
-| 🧱 SQLAlchemy | ORM в проектах на FastAPI |
+**Core & Systems**  
+![Go](https://img.shields.io/badge/Go-24292f?style=flat-square&logo=go&logoColor=00ADD8)
+![C](https://img.shields.io/badge/C-24292f?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square&logo=cplusplus&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-24292f?style=flat-square&logo=qt&logoColor=white)
+![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
 
-</details>
+**Web (Fullstack)**  
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
 
----
+**Data & Messaging**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-24292f?style=flat-square&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-24292f?style=flat-square&logo=apachekafka&logoColor=white)
 
-<details>
-<summary>Тестирование<p align="center"><img src="https://skillicons.dev/icons?i=pytest" height="30" /></summary>
-
-| Технология | Где использовал |
-|------------|-----------------|
-| 🧪 pytest | Юнит-тесты для backend API |
-| 🔶 Postman (автоматизация) | Изучаю сценарии с автотестами и коллекциями |
-
-</details>
-
----
-
-<details>
-<summary>Прочее<p align="center"><img src="https://skillicons.dev/icons?i=tailwind" height="30" /></summary>
-
-| Технология | Где использовал |
-|------------|-----------------|
-| <img src="https://skillicons.dev/icons?i=tailwind" height="30" /> TailwindCSS | UI в Next.js проекте |
-| ESLint / Prettier | Использую в frontend-проектах (Next.js) |
-| 🧾 Swagger / OpenAPI | Генерация документации FastAPI, ручное редактирование спецификаций |
-
-</details>
-</details>
+**Environment & Ops**  
+![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square&logo=linux&logoColor=white)
+![UNIX](https://img.shields.io/badge/UNIX-24292f?style=flat-square&logo=gnubash&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-24292f?style=flat-square&logo=windows11&logoColor=white)
 
 ---
-
-## В процессе изучения
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,react,vue,express,flask,django,tensorflow,opencv,kubernetes,ansible,nginx,grafana,postgres,mysql,cypress,githubactions,huggingface,openai,stablediffusion" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zeotq&theme=transparent&text_color=c9d1d9&icon_color=00ADD8&hide_border=true&hide_rank=true&hide_title=true&show_icons=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=zeotq&theme=transparent&text_color=24292f&icon_color=00ADD8&hide_border=true&hide_rank=true&hide_title=true&show_icons=true" />
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=zeotq&theme=transparent&hide_border=true&hide_rank=true&hide_title=true&show_icons=true" width="380" />
+  </picture>
 </p>
-
----
-
-## 📂 Мои проекты
-
-### 🔗 [**Gemini Gateway**](https://github.com/zeotq/gemini-gateway)
-Gemini Gateway — это REST API сервис, построенный на FastAPI, предоставляющий удобный и изолированный способ взаимодействия с Gemini AI для других сервисов.
-
-### 🔗 [**Infinity Site Navigation API**](https://github.com/zeotq/infinity-site-navigation)
-Это FastAPI приложение предназначено для динамической генерации и обслуживания HTML-страниц на основе структуры файловой системы и интеграции с внешним сервисом генерации контента [Gemini Gateway](https://github.com/zeotq/gemini-gateway).
-
-### 🔗 [**Court Case Monitor**](https://github.com/zeotq/court-case-monitor)
-Описание проекта: Open Source приложение для отслеживания судебных дел на платформе Электронное правосудие.
-
-### 🔗 [**Structures**](https://github.com/zeotq/structures)
-Описание проекта: макросные структуры данных на чистом Си.
-
----
-
-### 🎶 Хобби
-
-- 3D моделирование
-- Создание видео (Adobe Premiere Pro, After Effects)
-- Музыка (FL Studio)
