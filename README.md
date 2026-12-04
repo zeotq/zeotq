@@ -48,10 +48,16 @@
 
 ---
 
+<br />
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zeotq&theme=transparent&text_color=c9d1d9&icon_color=00ADD8&hide_border=true&hide_rank=true&hide_title=true&show_icons=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=zeotq&theme=transparent&text_color=24292f&icon_color=00ADD8&hide_border=true&hide_rank=true&hide_title=true&show_icons=true" />
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=zeotq&theme=transparent&hide_border=true&hide_rank=true&hide_title=true&show_icons=true" width="380" />
-  </picture>
+  <a href="https://github.smotryashiy.ru/ping">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.smotryashiy.ru/terminal.svg?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github.smotryashiy.ru/terminal.svg?theme=light" />
+      <img alt="Interactive Terminal" src="https://github.smotryashiy.ru/terminal.svg?theme=dark" width="680" />
+    </picture>
+  </a>
+  <br />
+  <sub><a href="https://github.smotryashiy.ru/ping"><code>&gt;_ Click terminal to say hello</code></a> · Go + SVG</sub>
 </p>
